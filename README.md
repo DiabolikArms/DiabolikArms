@@ -1,30 +1,23 @@
-# 👋 Hi, I’m Abhishek Kumar ([Portfolio](https://diabolikarms.github.io/Portfolio_Card/))
+# Hi, I'm Abhishek 👋
 
-## Interests
-I’m passionate about **Web/App Development**, **Machine Learning**, **Data Analytics**, and **Product Management**. I enjoy turning complex problems into simple and intuitive solutions.
+**Backend engineer working mostly in Java and SQL.** One of four founding engineers at **Vianta**, a Germany-based B2B SaaS startup, where I own the backend of a multi-tenant platform for product cost modelling.
 
-## Currently Learning
-I'm diving deeper into **NLP** and **Data Structures**, aiming for a 5 star on codechef.
+- 🏗️ **Now:** Java services on SAP CAP, OData v4 APIs, HANA stored procedures and SQL at Vianta. I also lead our MCP work, the tools that let AI agents run workflows inside the product
+- 💼 **Before:** Java services and REST APIs at UKG · led ISRO's planetary data portal as an intern
+- 📄 **Published:** LREC 2026 (first author) · IEEE InGARSS 2024
+- 🏆 **Competitive programming:** CodeChef 4-star (max 1804), 24th globally in Starters 154
+- 🎓 IIT Bhubaneswar, 2025
 
-## Collaboration
-I’m looking to collaborate on innovative projects in **Web Development** and **Machine Learning**. Let's connect and create something amazing together!
+## Featured project
 
-## Reach Me
-- **Email:** [ak7032003@gmail.com](mailto:ak7032003@gmail.com)
-- **LinkedIn:** [Abhishek Kumar](https://www.linkedin.com/in/abhishek-kumar-5b3513249/)
+**[payments-ledger](https://github.com/DiabolikArms/payments-ledger)**: a double-entry payments API in Java 21 and PostgreSQL. Transfers stay correct under concurrent load (row locks in a fixed order, so no overdrafts and no deadlocks), and retries never charge twice (idempotency keys). Tested with 50 to 100 parallel requests on every push.
 
----
+## Stack
 
-### Skills
-- **Programming Languages:** C, C++, R, Python, JavaScript, TypeScript, Kotlin
-- **Web Development:** ReactJS, Node.js, ExpressJS, MongoDB, NextJS
-- **Web Scraping & Data Analysis**
-- **Product Management**
+- **Backend:** Java · SQL · SAP CAP · SAP HANA Cloud · PostgreSQL · REST and OData APIs · Node.js
+- **Cloud and tools:** GCP · Cloud Foundry · AWS S3 · Docker · Git · JUnit · GitHub Actions
+- **Also:** TypeScript · React · Python
 
-### Notable Experience
-- **SDE at UKG**
-- **SDE Intern at ISRO**
-- **Freelance Web Developer at vDev Inc (NY)**
-- **Product Management Intern at Foruppo**
+## Reach me
 
-Feel free to check out my repositories and contributions. Looking forward to connecting with fellow developers and tech enthusiasts!
+[Portfolio](https://diabolikarms.github.io/Portfolio_Card/) · [LinkedIn](https://www.linkedin.com/in/abhishek-kumar-5b3513249/) · [ak7032003@gmail.com](mailto:ak7032003@gmail.com)
